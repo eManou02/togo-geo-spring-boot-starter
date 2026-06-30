@@ -15,10 +15,10 @@ mémoire au démarrage.
 
 | Niveau | Nombre | Coordonnées GPS |
 |--------|--------|-----------------|
-| Région | 5 | ✅ |
-| Préfecture | 39 | ✅ |
-| Commune | 117 | ❌ (à venir) |
-| Canton | 393 | ❌ (à venir) |
+| Région | 5 | Oui |
+| Préfecture | 39 | Oui |
+| Commune | 117 | Non (à venir) |
+| Canton | 393 | Non (à venir) |
 
 ## Étape 1 : Ajouter la dépendance
 
@@ -34,7 +34,7 @@ Dans ton fichier `pom.xml`, à l'intérieur de `<dependencies>` :
 
 *(Gradle : `implementation 'io.github.emanou02:togo-geo-spring-boot-starter:0.2.0'`)*
 
-Recharge Maven, et c'est prêt. 🎉
+Recharge Maven, et c'est prêt.
 
 ## Étape 2 : L'utiliser
 
@@ -116,7 +116,7 @@ Chaque élément est un `AdminUnit`. Tu peux lire :
 - `parent()` — l'élément au-dessus
 - `children()` — les éléments en dessous
 
-## ⚠️ Le piège à éviter
+## Le piège à éviter
 
 Ne renvoie **jamais** un `AdminUnit` directement en JSON : il contient des liens
 vers son parent **et** ses enfants, ce qui tourne en boucle à l'infini.
