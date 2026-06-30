@@ -46,14 +46,14 @@ cantons currently ship with their name and parent only.
 <dependency>
   <groupId>io.github.emanou02</groupId>
   <artifactId>togo-geo-spring-boot-starter</artifactId>
-  <version>0.1.0</version>
+  <version>0.2.0</version>
 </dependency>
 ```
 
 ### Gradle
 
 ```groovy
-implementation 'io.github.emanou02:togo-geo-spring-boot-starter:0.1.0'
+implementation 'io.github.emanou02:togo-geo-spring-boot-starter:0.2.0'
 ```
 
 <details>
@@ -70,10 +70,41 @@ implementation 'io.github.emanou02:togo-geo-spring-boot-starter:0.1.0'
 <dependency>
   <groupId>com.github.eManou02</groupId>
   <artifactId>togo-geo-spring-boot-starter</artifactId>
-  <version>v0.1.0</version>
+  <version>v0.2.0</version>
 </dependency>
 ```
 </details>
+
+## Instant REST API (zero code)
+
+In a Spring **web** application, adding the dependency is enough to get a
+working REST API — **you don't write a single controller**. Start your app and
+call:
+
+| Endpoint | Description |
+|----------|-------------|
+| `GET /api/togo/regions` | All regions |
+| `GET /api/togo/prefectures` | All prefectures |
+| `GET /api/togo/communes` | All communes |
+| `GET /api/togo/cantons` | All cantons |
+| `GET /api/togo/search?q=kara` | Search across every level |
+| `GET /api/togo/nearby?lat=6.13&lng=1.22&radiusKm=10` | Units within a radius |
+
+Each item is returned as flat JSON, e.g.:
+
+```json
+{ "level": "REGION", "nom": "Maritime", "slug": "maritime",
+  "latitude": 6.501957, "longitude": 1.280051, "path": "Maritime" }
+```
+
+Don't want the auto-exposed endpoints? Turn them off:
+
+```properties
+togo.geo.web.enabled=false
+```
+
+Prefer your own routes/shapes? Inject `TogoGeoService` and build them yourself
+(see below).
 
 ## Quick start
 
@@ -203,6 +234,7 @@ All optional (`application.properties` / `application.yml`):
 |----------|---------|-------------|
 | `togo.geo.enabled` | `true` | Enable/disable loading the dataset. |
 | `togo.geo.dataset-location` | `classpath:data/togo-admin.json` | Spring resource for the dataset (override to ship your own). |
+| `togo.geo.web.enabled` | `true` | Auto-expose the REST API under `/api/togo/**` (web apps only). |
 
 ## Data sources & license
 
@@ -221,6 +253,7 @@ its sources.
 
 | Version | Notes |
 |---------|-------|
+| `0.2.0` | Zero-code REST API auto-exposed under `/api/togo/**` (toggle with `togo.geo.web.enabled`). |
 | `0.1.0` | First release: regions, prefectures, communes, cantons; in-memory `TogoGeoService` (search, navigation, proximity). |
 
 Published versions on Maven Central are immutable — the next change ships as

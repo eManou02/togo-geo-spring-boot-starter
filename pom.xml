@@ -13,7 +13,7 @@
 
 	<groupId>io.github.emanou02</groupId>
 	<artifactId>togo-geo-spring-boot-starter</artifactId>
-	<version>0.1.0</version>
+	<version>0.2.0</version>
 	<name>Togo Geo Spring Boot Starter</name>
 	<description>Hiérarchie administrative du Togo (régions, préfectures, communes, cantons) embarquée et chargée en mémoire — sans base de données.</description>
 	<url>https://github.com/eManou02/togo-geo-spring-boot-starter</url>
@@ -56,6 +56,13 @@
 		<dependency>
 			<groupId>com.fasterxml.jackson.core</groupId>
 			<artifactId>jackson-databind</artifactId>
+		</dependency>
+
+		<!-- Pour l'API REST auto-exposée. Optional : non transmis aux projets non-web. -->
+		<dependency>
+			<groupId>org.springframework.boot</groupId>
+			<artifactId>spring-boot-starter-web</artifactId>
+			<optional>true</optional>
 		</dependency>
 
 		<dependency>
