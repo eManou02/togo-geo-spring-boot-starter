@@ -1,0 +1,11 @@
+Togo Geo Spring Boot Starter
+Copyright 2026 eManou02
+
+This product includes data derived from:
+  - Géoportail institutionnel de la République Togolaise
+    (https://geoportail.gouv.tg/) — © République Togolaise.
+  - geoBoundaries gbOpen (https://www.geoboundaries.org/) — CC BY 4.0.
+    Runfola, D. et al. (2020) PLoS ONE 15(4): e0231866.
+
+See ATTRIBUTIONS.md for details. The bundled data remains subject to the
+licenses of its sources; the source code is licensed under Apache-2.0.

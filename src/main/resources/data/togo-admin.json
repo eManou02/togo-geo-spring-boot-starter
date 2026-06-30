@@ -1,0 +1,4057 @@
+{
+  "version": "2",
+  "generatedAt": "2026-06-30T11:39:36.319914+00:00",
+  "sources": [
+    {
+      "name": "Géoportail institutionnel de la République Togolaise — hiérarchie administrative",
+      "license": "© République Togolaise",
+      "url": "https://geoportail.gouv.tg/"
+    },
+    {
+      "name": "geoBoundaries gbOpen TGO ADM1/ADM2 — centroïdes régions/préfectures",
+      "license": "CC BY 4.0",
+      "url": "https://www.geoboundaries.org/"
+    }
+  ],
+  "regions": [
+    {
+      "nom": "Centrale",
+      "slug": "centrale",
+      "latitude": 8.621826,
+      "longitude": 1.068625,
+      "prefectures": [
+        {
+          "nom": "Blitta",
+          "slug": "blitta",
+          "latitude": 8.155465,
+          "longitude": 0.926539,
+          "communes": [
+            {
+              "nom": "Blitta 1",
+              "slug": "blitta-1",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Blitta",
+                  "slug": "blitta",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Blitta-Village",
+                  "slug": "blitta-village",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Doufouli",
+                  "slug": "doufouli",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Pagala-Gare",
+                  "slug": "pagala-gare",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Tchaloudè",
+                  "slug": "tchaloude",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Waragni",
+                  "slug": "waragni",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Yaloumbè",
+                  "slug": "yaloumbe",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            },
+            {
+              "nom": "Blitta 2",
+              "slug": "blitta-2",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Agbandi",
+                  "slug": "agbandi",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Koffiti",
+                  "slug": "koffiti",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Langabou",
+                  "slug": "langabou",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Tcharè-Baou",
+                  "slug": "tchare-baou",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            },
+            {
+              "nom": "Blitta 3",
+              "slug": "blitta-3",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Atchintsè",
+                  "slug": "atchintse",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Diguengué",
+                  "slug": "diguengue",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Dikpéléou",
+                  "slug": "dikpeleou",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Katchenkè",
+                  "slug": "katchenke",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "M'Poti",
+                  "slug": "m-poti",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Pagala-Village",
+                  "slug": "pagala-village",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Tchifama",
+                  "slug": "tchifama",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Tintchro",
+                  "slug": "tintchro",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Welly",
+                  "slug": "welly",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Yégué",
+                  "slug": "yegue",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nom": "Mô",
+          "slug": "mo",
+          "latitude": null,
+          "longitude": null,
+          "communes": [
+            {
+              "nom": "Mô 1",
+              "slug": "mo-1",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Boulohou",
+                  "slug": "boulohou",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Djarkpanga",
+                  "slug": "djarkpanga",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Kagnigbara",
+                  "slug": "kagnigbara",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            },
+            {
+              "nom": "Mô 2",
+              "slug": "mo-2",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Saïboudè",
+                  "slug": "saiboude",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Tindjasse",
+                  "slug": "tindjasse",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nom": "Sotouboua",
+          "slug": "sotouboua",
+          "latitude": 8.636812,
+          "longitude": 0.932449,
+          "communes": [
+            {
+              "nom": "Sotouboua 1",
+              "slug": "sotouboua-1",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Kaniamboua",
+                  "slug": "kaniamboua",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Sotouboua",
+                  "slug": "sotouboua",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Tabindè",
+                  "slug": "tabinde",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            },
+            {
+              "nom": "Sotouboua 2",
+              "slug": "sotouboua-2",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Adjengré",
+                  "slug": "adjengre",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Aouda",
+                  "slug": "aouda",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Fazao",
+                  "slug": "fazao",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Kériadé",
+                  "slug": "keriade",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Séssaro",
+                  "slug": "sessaro",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Tittigbe",
+                  "slug": "tittigbe",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            },
+            {
+              "nom": "Sotouboua 3",
+              "slug": "sotouboua-3",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Bodjondè",
+                  "slug": "bodjonde",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Kazaboua",
+                  "slug": "kazaboua",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Tchébébé",
+                  "slug": "tchebebe",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nom": "Tchamba",
+          "slug": "tchamba",
+          "latitude": 8.734042,
+          "longitude": 1.459021,
+          "communes": [
+            {
+              "nom": "Tchamba 1",
+              "slug": "tchamba-1",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Affem",
+                  "slug": "affem",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Alibi I",
+                  "slug": "alibi-i",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Kri-Kri",
+                  "slug": "kri-kri",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Larini",
+                  "slug": "larini",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Tchamba",
+                  "slug": "tchamba",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            },
+            {
+              "nom": "Tchamba 2",
+              "slug": "tchamba-2",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Bago",
+                  "slug": "bago",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Koussountou",
+                  "slug": "koussountou",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            },
+            {
+              "nom": "Tchamba 3",
+              "slug": "tchamba-3",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Balanka",
+                  "slug": "balanka",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Goubi",
+                  "slug": "goubi",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Kaboli",
+                  "slug": "kaboli",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nom": "Tchaoudjo",
+          "slug": "tchaoudjo",
+          "latitude": 8.998194,
+          "longitude": 1.172306,
+          "communes": [
+            {
+              "nom": "Tchaoudjo 1",
+              "slug": "tchaoudjo-1",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Kadambara",
+                  "slug": "kadambara",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Kpangalam",
+                  "slug": "kpangalam",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Kparataou",
+                  "slug": "kparataou",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Sokodè (Komah)",
+                  "slug": "sokode-komah",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Tchalo",
+                  "slug": "tchalo",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            },
+            {
+              "nom": "Tchaoudjo 2",
+              "slug": "tchaoudjo-2",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Lama-Tessi",
+                  "slug": "lama-tessi",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            },
+            {
+              "nom": "Tchaoudjo 3",
+              "slug": "tchaoudjo-3",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Aléhéridè",
+                  "slug": "aleheride",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Amaïde",
+                  "slug": "amaide",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Kolina",
+                  "slug": "kolina",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Kéméni",
+                  "slug": "kemeni",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            },
+            {
+              "nom": "Tchaoudjo 4",
+              "slug": "tchaoudjo-4",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Agouloudè",
+                  "slug": "agouloude",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Kpassaouade",
+                  "slug": "kpassaouade",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Wassarabo",
+                  "slug": "wassarabo",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nom": "Kara",
+      "slug": "kara",
+      "latitude": 9.593423,
+      "longitude": 0.869917,
+      "prefectures": [
+        {
+          "nom": "Assoli",
+          "slug": "assoli",
+          "latitude": 9.331571,
+          "longitude": 1.196364,
+          "communes": [
+            {
+              "nom": "Assoli 1",
+              "slug": "assoli-1",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Bafilo",
+                  "slug": "bafilo",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Bouladè",
+                  "slug": "boulade",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Dako (Daoude)",
+                  "slug": "dako-daoude",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            },
+            {
+              "nom": "Assoli 2",
+              "slug": "assoli-2",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Alédjo",
+                  "slug": "aledjo",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Koumondè",
+                  "slug": "koumonde",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            },
+            {
+              "nom": "Assoli 3",
+              "slug": "assoli-3",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Soudou",
+                  "slug": "soudou",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nom": "Bassar",
+          "slug": "bassar",
+          "latitude": 9.256312,
+          "longitude": 0.757732,
+          "communes": [
+            {
+              "nom": "Bassar 1",
+              "slug": "bassar-1",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Baghan",
+                  "slug": "baghan",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Bassar",
+                  "slug": "bassar",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Kalanga",
+                  "slug": "kalanga",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            },
+            {
+              "nom": "Bassar 2",
+              "slug": "bassar-2",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Bangeli",
+                  "slug": "bangeli",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Bitchabe",
+                  "slug": "bitchabe",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Dimori",
+                  "slug": "dimori",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            },
+            {
+              "nom": "Bassar 3",
+              "slug": "bassar-3",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Kabou",
+                  "slug": "kabou",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Manga",
+                  "slug": "manga",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            },
+            {
+              "nom": "Bassar 4",
+              "slug": "bassar-4",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Sanda-Afohou",
+                  "slug": "sanda-afohou",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Sanda-Kagbanda",
+                  "slug": "sanda-kagbanda",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nom": "Binah",
+          "slug": "binah",
+          "latitude": 9.723405,
+          "longitude": 1.310473,
+          "communes": [
+            {
+              "nom": "Binah 1",
+              "slug": "binah-1",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Boufalé",
+                  "slug": "boufale",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Lama-Dessi",
+                  "slug": "lama-dessi",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Pagouda",
+                  "slug": "pagouda",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Pessaré",
+                  "slug": "pessare",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Pitikita",
+                  "slug": "pitikita",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Solla",
+                  "slug": "solla",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            },
+            {
+              "nom": "Binah 2",
+              "slug": "binah-2",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Kémérida",
+                  "slug": "kemerida",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Kétao",
+                  "slug": "ketao",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Sirka",
+                  "slug": "sirka",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nom": "Dankpen",
+          "slug": "dankpen",
+          "latitude": 9.691209,
+          "longitude": 0.56427,
+          "communes": [
+            {
+              "nom": "Dankpen 1",
+              "slug": "dankpen-1",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Guérin-Kouka",
+                  "slug": "guerin-kouka",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Katchamba",
+                  "slug": "katchamba",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Koulféikou",
+                  "slug": "koulfeikou",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Naompoch",
+                  "slug": "naompoch",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            },
+            {
+              "nom": "Dankpen 2",
+              "slug": "dankpen-2",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Koutchitchéou",
+                  "slug": "koutchitcheou",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Namon",
+                  "slug": "namon",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Natchiboré",
+                  "slug": "natchibore",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Natchitikpi",
+                  "slug": "natchitikpi",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            },
+            {
+              "nom": "Dankpen 3",
+              "slug": "dankpen-3",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Bapuré",
+                  "slug": "bapure",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Kidjabou",
+                  "slug": "kidjabou",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Nandouta",
+                  "slug": "nandouta",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Nawaré",
+                  "slug": "naware",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nom": "Doufelgou",
+          "slug": "doufelgou",
+          "latitude": 9.836859,
+          "longitude": 1.103874,
+          "communes": [
+            {
+              "nom": "Doufelgou 1",
+              "slug": "doufelgou-1",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Agbandè-Yaka",
+                  "slug": "agbande-yaka",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Baga",
+                  "slug": "baga",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Koka",
+                  "slug": "koka",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Massédéna",
+                  "slug": "massedena",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Niamtougou",
+                  "slug": "niamtougou",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Pouda",
+                  "slug": "pouda",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Siou",
+                  "slug": "siou",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Ténéga",
+                  "slug": "tenega",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            },
+            {
+              "nom": "Doufelgou 2",
+              "slug": "doufelgou-2",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Défalé",
+                  "slug": "defale",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            },
+            {
+              "nom": "Doufelgou 3",
+              "slug": "doufelgou-3",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Alloum",
+                  "slug": "alloum",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Anima",
+                  "slug": "anima",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Kadjalla",
+                  "slug": "kadjalla",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Kpaha",
+                  "slug": "kpaha",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Léon",
+                  "slug": "leon",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Tchoré",
+                  "slug": "tchore",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nom": "Kozah",
+          "slug": "kozah",
+          "latitude": 9.554903,
+          "longitude": 1.160303,
+          "communes": [
+            {
+              "nom": "Kozah 1",
+              "slug": "kozah-1",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Commune De Kara",
+                  "slug": "commune-de-kara",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Landa",
+                  "slug": "landa",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Lassa",
+                  "slug": "lassa",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Soumdina",
+                  "slug": "soumdina",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            },
+            {
+              "nom": "Kozah 2",
+              "slug": "kozah-2",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Bohou",
+                  "slug": "bohou",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Kouméa",
+                  "slug": "koumea",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Pya",
+                  "slug": "pya",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Sara-Kawa",
+                  "slug": "sara-kawa",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Tcharè",
+                  "slug": "tchare",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Tchitchao",
+                  "slug": "tchitchao",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Yadè",
+                  "slug": "yade",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            },
+            {
+              "nom": "Kozah 3",
+              "slug": "kozah-3",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Awandjélo",
+                  "slug": "awandjelo",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Kpinzindè",
+                  "slug": "kpinzinde",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            },
+            {
+              "nom": "Kozah 4",
+              "slug": "kozah-4",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Atchangbadè",
+                  "slug": "atchangbade",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Djamdè",
+                  "slug": "djamde",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nom": "Kéran",
+          "slug": "keran",
+          "latitude": 10.018385,
+          "longitude": 0.918754,
+          "communes": [
+            {
+              "nom": "Kéran 1",
+              "slug": "keran-1",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Akpontè",
+                  "slug": "akponte",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Kantè",
+                  "slug": "kante",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Pessidè",
+                  "slug": "pesside",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            },
+            {
+              "nom": "Kéran 2",
+              "slug": "keran-2",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Ataloté",
+                  "slug": "atalote",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Hélota",
+                  "slug": "helota",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Ossacré",
+                  "slug": "ossacre",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            },
+            {
+              "nom": "Kéran 3",
+              "slug": "keran-3",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Koutougou",
+                  "slug": "koutougou",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Nadoba",
+                  "slug": "nadoba",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Warengo",
+                  "slug": "warengo",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nom": "Maritime",
+      "slug": "maritime",
+      "latitude": 6.501957,
+      "longitude": 1.280051,
+      "prefectures": [
+        {
+          "nom": "Agoè-Nyivé",
+          "slug": "agoe-nyive",
+          "latitude": null,
+          "longitude": null,
+          "communes": [
+            {
+              "nom": "Agoè-Nyivé 1",
+              "slug": "agoe-nyive-1",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Agoè-Nyivé",
+                  "slug": "agoe-nyive",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            },
+            {
+              "nom": "Agoè-Nyivé 2",
+              "slug": "agoe-nyive-2",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Légbassito",
+                  "slug": "legbassito",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            },
+            {
+              "nom": "Agoè-Nyivé 3",
+              "slug": "agoe-nyive-3",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Vakpossito",
+                  "slug": "vakpossito",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            },
+            {
+              "nom": "Agoè-Nyivé 4",
+              "slug": "agoe-nyive-4",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Togblekope",
+                  "slug": "togblekope",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            },
+            {
+              "nom": "Agoè-Nyivé 5",
+              "slug": "agoe-nyive-5",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Sanguera",
+                  "slug": "sanguera",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            },
+            {
+              "nom": "Agoè-Nyivé 6",
+              "slug": "agoe-nyive-6",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Adétikopé",
+                  "slug": "adetikope",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nom": "Avé",
+          "slug": "ave",
+          "latitude": 6.45249,
+          "longitude": 0.921782,
+          "communes": [
+            {
+              "nom": "Avé 1",
+              "slug": "ave-1",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Ando",
+                  "slug": "ando",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Assahoun",
+                  "slug": "assahoun",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Edzi",
+                  "slug": "edzi",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Kévé",
+                  "slug": "keve",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Tovégan",
+                  "slug": "tovegan",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Zolo",
+                  "slug": "zolo",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            },
+            {
+              "nom": "Avé 2",
+              "slug": "ave-2",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Aképé",
+                  "slug": "akepe",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Badja",
+                  "slug": "badja",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Noépé",
+                  "slug": "noepe",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nom": "Bas-Mono",
+          "slug": "bas-mono",
+          "latitude": 6.466156,
+          "longitude": 1.656003,
+          "communes": [
+            {
+              "nom": "Bas-Mono 1",
+              "slug": "bas-mono-1",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Afagnan-Gbléta",
+                  "slug": "afagnan-gbleta",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Afagnangan",
+                  "slug": "afagnangan",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Kpétsou",
+                  "slug": "kpetsou",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            },
+            {
+              "nom": "Bas-Mono 2",
+              "slug": "bas-mono-2",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Agbétiko",
+                  "slug": "agbetiko",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Agome-Glozou",
+                  "slug": "agome-glozou",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Attitogon",
+                  "slug": "attitogon",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Hompou",
+                  "slug": "hompou",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nom": "Golfe",
+          "slug": "golfe",
+          "latitude": 6.224883,
+          "longitude": 1.169795,
+          "communes": [
+            {
+              "nom": "Golfe 1",
+              "slug": "golfe-1",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Bè-Est",
+                  "slug": "be-est",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            },
+            {
+              "nom": "Golfe 2",
+              "slug": "golfe-2",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Bè-Centre",
+                  "slug": "be-centre",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            },
+            {
+              "nom": "Golfe 3",
+              "slug": "golfe-3",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Bè-Ouest",
+                  "slug": "be-ouest",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            },
+            {
+              "nom": "Golfe 4",
+              "slug": "golfe-4",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Amoutivé",
+                  "slug": "amoutive",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            },
+            {
+              "nom": "Golfe 5",
+              "slug": "golfe-5",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Aflao-Gakli",
+                  "slug": "aflao-gakli",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            },
+            {
+              "nom": "Golfe 6",
+              "slug": "golfe-6",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Baguida",
+                  "slug": "baguida",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            },
+            {
+              "nom": "Golfe 7",
+              "slug": "golfe-7",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Aflao-Sagbado",
+                  "slug": "aflao-sagbado",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nom": "Lacs",
+          "slug": "lacs",
+          "latitude": 6.295709,
+          "longitude": 1.65502,
+          "communes": [
+            {
+              "nom": "Lacs 1",
+              "slug": "lacs-1",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Aného",
+                  "slug": "aneho",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Canton D’Aneho",
+                  "slug": "canton-d-aneho",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Glidji",
+                  "slug": "glidji",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            },
+            {
+              "nom": "Lacs 2",
+              "slug": "lacs-2",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Agouégan",
+                  "slug": "agouegan",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Aklakou",
+                  "slug": "aklakou",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            },
+            {
+              "nom": "Lacs 3",
+              "slug": "lacs-3",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Agbodrafo",
+                  "slug": "agbodrafo",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Gbodjomé",
+                  "slug": "gbodjome",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            },
+            {
+              "nom": "Lacs 4",
+              "slug": "lacs-4",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Anfoin",
+                  "slug": "anfoin",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Fiata",
+                  "slug": "fiata",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Ganavé",
+                  "slug": "ganave",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nom": "Vo",
+          "slug": "vo",
+          "latitude": 6.373238,
+          "longitude": 1.495021,
+          "communes": [
+            {
+              "nom": "Vo 1",
+              "slug": "vo-1",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Vo-Koutimé",
+                  "slug": "vo-koutime",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Vogan",
+                  "slug": "vogan",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            },
+            {
+              "nom": "Vo 2",
+              "slug": "vo-2",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Anyron-Kopé",
+                  "slug": "anyron-kope",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Togoville",
+                  "slug": "togoville",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            },
+            {
+              "nom": "Vo 3",
+              "slug": "vo-3",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Dagbati",
+                  "slug": "dagbati",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Dzrékpo",
+                  "slug": "dzrekpo",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Mome-Hounkpati",
+                  "slug": "mome-hounkpati",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            },
+            {
+              "nom": "Vo 4",
+              "slug": "vo-4",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Akoumapé",
+                  "slug": "akoumape",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Hahotoé",
+                  "slug": "hahotoe",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Sévagan",
+                  "slug": "sevagan",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nom": "Yoto",
+          "slug": "yoto",
+          "latitude": 6.677251,
+          "longitude": 1.445178,
+          "communes": [
+            {
+              "nom": "Yoto 1",
+              "slug": "yoto-1",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Amoussimé",
+                  "slug": "amoussime",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Kini-Kondji",
+                  "slug": "kini-kondji",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Kouvé",
+                  "slug": "kouve",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Tabligbo",
+                  "slug": "tabligbo",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            },
+            {
+              "nom": "Yoto 2",
+              "slug": "yoto-2",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Ahépé",
+                  "slug": "ahepe",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Tchékpo",
+                  "slug": "tchekpo",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Zafi",
+                  "slug": "zafi",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            },
+            {
+              "nom": "Yoto 3",
+              "slug": "yoto-3",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Essé-Godjin",
+                  "slug": "esse-godjin",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Gboto",
+                  "slug": "gboto",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Sendome",
+                  "slug": "sendome",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Tokpli",
+                  "slug": "tokpli",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Tométy-Kondji",
+                  "slug": "tomety-kondji",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nom": "Zio",
+          "slug": "zio",
+          "latitude": 6.521408,
+          "longitude": 1.153744,
+          "communes": [
+            {
+              "nom": "Zio 1",
+              "slug": "zio-1",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Abobo",
+                  "slug": "abobo",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Dalavé",
+                  "slug": "dalave",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Davié",
+                  "slug": "davie",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Djagblé",
+                  "slug": "djagble",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Gbatopé",
+                  "slug": "gbatope",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Gblainvié",
+                  "slug": "gblainvie",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Kpomé",
+                  "slug": "kpome",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Tsévié",
+                  "slug": "tsevie",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            },
+            {
+              "nom": "Zio 2",
+              "slug": "zio-2",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Bolou",
+                  "slug": "bolou",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Kovié",
+                  "slug": "kovie",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Mission-Tové",
+                  "slug": "mission-tove",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Wli",
+                  "slug": "wli",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            },
+            {
+              "nom": "Zio 3",
+              "slug": "zio-3",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Agbélouvé",
+                  "slug": "agbelouve",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Gamé-Sèva",
+                  "slug": "game-seva",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            },
+            {
+              "nom": "Zio 4",
+              "slug": "zio-4",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Gapé-Centre",
+                  "slug": "gape-centre",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Gapé-Kpodji",
+                  "slug": "gape-kpodji",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nom": "Plateaux",
+      "slug": "plateaux",
+      "latitude": 7.44986,
+      "longitude": 1.133609,
+      "prefectures": [
+        {
+          "nom": "Agou",
+          "slug": "agou",
+          "latitude": 6.751961,
+          "longitude": 0.772097,
+          "communes": [
+            {
+              "nom": "Agou 1",
+              "slug": "agou-1",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Agou-Akplolo",
+                  "slug": "agou-akplolo",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Agou-Atigbé",
+                  "slug": "agou-atigbe",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Agou-Iboé",
+                  "slug": "agou-iboe",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Agou-Kébo",
+                  "slug": "agou-kebo",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Agou-Nyogbo-Agbétiko",
+                  "slug": "agou-nyogbo-agbetiko",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Agou-Nyogbo-Dzidjole",
+                  "slug": "agou-nyogbo-dzidjole",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Agou-Tavié",
+                  "slug": "agou-tavie",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Assahoun-Fiagbé",
+                  "slug": "assahoun-fiagbe",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Gadja",
+                  "slug": "gadja",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            },
+            {
+              "nom": "Agou 2",
+              "slug": "agou-2",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Agotimé-Nord",
+                  "slug": "agotime-nord",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Agotimé-Sud (Adzakpa)",
+                  "slug": "agotime-sud-adzakpa",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Amoussou-Kopé",
+                  "slug": "amoussou-kope",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nom": "Akébou",
+          "slug": "akebou",
+          "latitude": 7.815038,
+          "longitude": 0.798406,
+          "communes": [
+            {
+              "nom": "Akébou 1",
+              "slug": "akebou-1",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Djon",
+                  "slug": "djon",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Gbendè",
+                  "slug": "gbende",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Kougnohou",
+                  "slug": "kougnohou",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Veh",
+                  "slug": "veh",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Yalla",
+                  "slug": "yalla",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            },
+            {
+              "nom": "Akébou 2",
+              "slug": "akebou-2",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Kamina-Akébou",
+                  "slug": "kamina-akebou",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Kpalavé",
+                  "slug": "kpalave",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Sérégbénè",
+                  "slug": "seregbene",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nom": "Amou",
+          "slug": "amou",
+          "latitude": 7.546783,
+          "longitude": 1.001388,
+          "communes": [
+            {
+              "nom": "Amou 1",
+              "slug": "amou-1",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Adiva",
+                  "slug": "adiva",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Amlamé (Ouma)",
+                  "slug": "amlame-ouma",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Imlè-Adiva",
+                  "slug": "imle-adiva",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            },
+            {
+              "nom": "Amou 2",
+              "slug": "amou-2",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Amou-Oblo",
+                  "slug": "amou-oblo",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Ekpégnon",
+                  "slug": "ekpegnon",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Kpatégan",
+                  "slug": "kpategan",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Sodo",
+                  "slug": "sodo",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            },
+            {
+              "nom": "Amou 3",
+              "slug": "amou-3",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Avédjè",
+                  "slug": "avedje",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Evou",
+                  "slug": "evou",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Gamé",
+                  "slug": "game",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Hihéatro",
+                  "slug": "hiheatro",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Okpahoé",
+                  "slug": "okpahoe",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Otadi",
+                  "slug": "otadi",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Témédja",
+                  "slug": "temedja",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nom": "Anié",
+          "slug": "anie",
+          "latitude": 7.72576,
+          "longitude": 1.401762,
+          "communes": [
+            {
+              "nom": "Anié 1",
+              "slug": "anie-1",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Anié",
+                  "slug": "anie",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Kolo-Kopé",
+                  "slug": "kolo-kope",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Pallakoko",
+                  "slug": "pallakoko",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            },
+            {
+              "nom": "Anié 2",
+              "slug": "anie-2",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Adogbénou",
+                  "slug": "adogbenou",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Atchinédji",
+                  "slug": "atchinedji",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Glitto",
+                  "slug": "glitto",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nom": "Danyi",
+          "slug": "danyi",
+          "latitude": 7.268119,
+          "longitude": 0.699859,
+          "communes": [
+            {
+              "nom": "Danyi 1",
+              "slug": "danyi-1",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Danyi-Atigba",
+                  "slug": "danyi-atigba",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Danyi-Kakpa",
+                  "slug": "danyi-kakpa",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Yikpa",
+                  "slug": "yikpa",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            },
+            {
+              "nom": "Danyi 2",
+              "slug": "danyi-2",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Ahlon",
+                  "slug": "ahlon",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Danyi-Elavagnon",
+                  "slug": "danyi-elavagnon",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Danyi-Kpeto-Evita",
+                  "slug": "danyi-kpeto-evita",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nom": "Est-Mono",
+          "slug": "est-mono",
+          "latitude": 8.121931,
+          "longitude": 1.431002,
+          "communes": [
+            {
+              "nom": "Est-Mono 1",
+              "slug": "est-mono-1",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Elavagnon",
+                  "slug": "elavagnon",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Gbadjahè",
+                  "slug": "gbadjahe",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            },
+            {
+              "nom": "Est-Mono 2",
+              "slug": "est-mono-2",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Badin-Copé",
+                  "slug": "badin-cope",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Kamina",
+                  "slug": "kamina",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Morétan",
+                  "slug": "moretan",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            },
+            {
+              "nom": "Est-Mono 3",
+              "slug": "est-mono-3",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Kpéssi",
+                  "slug": "kpessi",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Nyamassila",
+                  "slug": "nyamassila",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nom": "Haho",
+          "slug": "haho",
+          "latitude": 6.9835,
+          "longitude": 1.242386,
+          "communes": [
+            {
+              "nom": "Haho 1",
+              "slug": "haho-1",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Atchavé",
+                  "slug": "atchave",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Dalia",
+                  "slug": "dalia",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Hahomégbé",
+                  "slug": "hahomegbe",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Notsé",
+                  "slug": "notse",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            },
+            {
+              "nom": "Haho 2",
+              "slug": "haho-2",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Asrama",
+                  "slug": "asrama",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            },
+            {
+              "nom": "Haho 3",
+              "slug": "haho-3",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Kpédomé",
+                  "slug": "kpedome",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            },
+            {
+              "nom": "Haho 4",
+              "slug": "haho-4",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Akpakpakpé",
+                  "slug": "akpakpakpe",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Kpegnon (Haito)",
+                  "slug": "kpegnon-haito",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Wahala",
+                  "slug": "wahala",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nom": "Kloto",
+          "slug": "kloto",
+          "latitude": 6.937048,
+          "longitude": 0.633195,
+          "communes": [
+            {
+              "nom": "Kloto 1",
+              "slug": "kloto-1",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Agome-Kpalime",
+                  "slug": "agome-kpalime",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Gbalabé",
+                  "slug": "gbalabe",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Hanyigba",
+                  "slug": "hanyigba",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Kpadapé",
+                  "slug": "kpadape",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Tomé",
+                  "slug": "tome",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Tové",
+                  "slug": "tove",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Womé",
+                  "slug": "wome",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Yokélé",
+                  "slug": "yokele",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            },
+            {
+              "nom": "Kloto 2",
+              "slug": "kloto-2",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Kpimé",
+                  "slug": "kpime",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Lavié",
+                  "slug": "lavie",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Lavié-Apédomé",
+                  "slug": "lavie-apedome",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            },
+            {
+              "nom": "Kloto 3",
+              "slug": "kloto-3",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Agomé-Tomégbé",
+                  "slug": "agome-tomegbe",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Agomé-Yoh",
+                  "slug": "agome-yoh",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Kouma",
+                  "slug": "kouma",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nom": "Kpélé",
+          "slug": "kpele",
+          "latitude": 7.121927,
+          "longitude": 0.8391,
+          "communes": [
+            {
+              "nom": "Kpélé 1",
+              "slug": "kpele-1",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Kpélé-Akata",
+                  "slug": "kpele-akata",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Kpélé-Dawlotou",
+                  "slug": "kpele-dawlotou",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Kpélé-Govié",
+                  "slug": "kpele-govie",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Kpélé-Novivé",
+                  "slug": "kpele-novive",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            },
+            {
+              "nom": "Kpélé 2",
+              "slug": "kpele-2",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Kpélé-Centre",
+                  "slug": "kpele-centre",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Kpélé-Dutoé",
+                  "slug": "kpele-dutoe",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Kpélé-Gbalédzé",
+                  "slug": "kpele-gbaledze",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Kpélé-Kamé",
+                  "slug": "kpele-kame",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Kpélé-Nord",
+                  "slug": "kpele-nord",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nom": "Moyen-Mono",
+          "slug": "moyen-mono",
+          "latitude": 7.177638,
+          "longitude": 1.562744,
+          "communes": [
+            {
+              "nom": "Moyen-Mono 1",
+              "slug": "moyen-mono-1",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Ahassomè",
+                  "slug": "ahassome",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Tado",
+                  "slug": "tado",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Tohoun",
+                  "slug": "tohoun",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            },
+            {
+              "nom": "Moyen-Mono 2",
+              "slug": "moyen-mono-2",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Katomé",
+                  "slug": "katome",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Kpékplémé",
+                  "slug": "kpekpleme",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Saligbé",
+                  "slug": "saligbe",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nom": "Ogou",
+          "slug": "ogou",
+          "latitude": 7.383934,
+          "longitude": 1.288171,
+          "communes": [
+            {
+              "nom": "Ogou 1",
+              "slug": "ogou-1",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Djama",
+                  "slug": "djama",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Gnagna",
+                  "slug": "gnagna",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Houdou",
+                  "slug": "houdou",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            },
+            {
+              "nom": "Ogou 2",
+              "slug": "ogou-2",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Akparé",
+                  "slug": "akpare",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Datcha",
+                  "slug": "datcha",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Katoré",
+                  "slug": "katore",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            },
+            {
+              "nom": "Ogou 3",
+              "slug": "ogou-3",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Gléi",
+                  "slug": "glei",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            },
+            {
+              "nom": "Ogou 4",
+              "slug": "ogou-4",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Ountivou",
+                  "slug": "ountivou",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nom": "Wawa",
+          "slug": "wawa",
+          "latitude": 7.535593,
+          "longitude": 0.727686,
+          "communes": [
+            {
+              "nom": "Wawa 1",
+              "slug": "wawa-1",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Badou",
+                  "slug": "badou",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Kpété-Béna",
+                  "slug": "kpete-bena",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Késsibo",
+                  "slug": "kessibo",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Tomégbé",
+                  "slug": "tomegbe",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            },
+            {
+              "nom": "Wawa 2",
+              "slug": "wawa-2",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Ekéto",
+                  "slug": "eketo",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Gbadi-N'kougna",
+                  "slug": "gbadi-n-kougna",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Gobé",
+                  "slug": "gobe",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            },
+            {
+              "nom": "Wawa 3",
+              "slug": "wawa-3",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Doumé",
+                  "slug": "doume",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Klabé-Efoukpa",
+                  "slug": "klabe-efoukpa",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Okou",
+                  "slug": "okou",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Ounabé",
+                  "slug": "ounabe",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Zogbégan",
+                  "slug": "zogbegan",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nom": "Savanes",
+      "slug": "savanes",
+      "latitude": 10.585841,
+      "longitude": 0.461139,
+      "prefectures": [
+        {
+          "nom": "Cinkassé",
+          "slug": "cinkasse",
+          "latitude": 11.056537,
+          "longitude": 0.091112,
+          "communes": [
+            {
+              "nom": "Cinkassé 1",
+              "slug": "cinkasse-1",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Boadé",
+                  "slug": "boade",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Cinkassé",
+                  "slug": "cinkasse",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Gouloungoussi",
+                  "slug": "gouloungoussi",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Noaga",
+                  "slug": "noaga",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            },
+            {
+              "nom": "Cinkassé 2",
+              "slug": "cinkasse-2",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Biankouri",
+                  "slug": "biankouri",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Nadjoundi",
+                  "slug": "nadjoundi",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Sam-Naba",
+                  "slug": "sam-naba",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Timbou",
+                  "slug": "timbou",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nom": "Kpendjal",
+          "slug": "kpendjal",
+          "latitude": 10.847541,
+          "longitude": 0.603565,
+          "communes": [
+            {
+              "nom": "Kpendjal 1",
+              "slug": "kpendjal-1",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Koundjoaré",
+                  "slug": "koundjoare",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Mandouri",
+                  "slug": "mandouri",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Tambigou",
+                  "slug": "tambigou",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            },
+            {
+              "nom": "Kpendjal 2",
+              "slug": "kpendjal-2",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Borgou",
+                  "slug": "borgou",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nom": "Kpendjal-Ouest",
+          "slug": "kpendjal-ouest",
+          "latitude": null,
+          "longitude": null,
+          "communes": [
+            {
+              "nom": "Kpendjal-Ouest 1",
+              "slug": "kpendjal-ouest-1",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Naki-Est",
+                  "slug": "naki-est",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Nayéga",
+                  "slug": "nayega",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Ogaro",
+                  "slug": "ogaro",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            },
+            {
+              "nom": "Kpendjal-Ouest 2",
+              "slug": "kpendjal-ouest-2",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Namoundjoga",
+                  "slug": "namoundjoga",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Papri",
+                  "slug": "papri",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Pogno",
+                  "slug": "pogno",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Tambonga",
+                  "slug": "tambonga",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nom": "Oti",
+          "slug": "oti",
+          "latitude": 10.346693,
+          "longitude": 0.569477,
+          "communes": [
+            {
+              "nom": "Oti 1",
+              "slug": "oti-1",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Faré",
+                  "slug": "fare",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Mango",
+                  "slug": "mango",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Sadori",
+                  "slug": "sadori",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            },
+            {
+              "nom": "Oti 2",
+              "slug": "oti-2",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Barkoissi",
+                  "slug": "barkoissi",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Galangashie",
+                  "slug": "galangashie",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Loko",
+                  "slug": "loko",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Nagbéni",
+                  "slug": "nagbeni",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Tchanaga",
+                  "slug": "tchanaga",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nom": "Oti-Sud",
+          "slug": "oti-sud",
+          "latitude": null,
+          "longitude": null,
+          "communes": [
+            {
+              "nom": "Oti-Sud 1",
+              "slug": "oti-sud-1",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Gando",
+                  "slug": "gando",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Mogou",
+                  "slug": "mogou",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Sagbiebou",
+                  "slug": "sagbiebou",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Tchamonga",
+                  "slug": "tchamonga",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            },
+            {
+              "nom": "Oti-Sud 2",
+              "slug": "oti-sud-2",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Koumongou",
+                  "slug": "koumongou",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Kountoire",
+                  "slug": "kountoire",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Nali",
+                  "slug": "nali",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nom": "Tandjoaré",
+          "slug": "tandjoare",
+          "latitude": null,
+          "longitude": null,
+          "communes": [
+            {
+              "nom": "Tandjoaré 1",
+              "slug": "tandjoare-1",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Bogou",
+                  "slug": "bogou",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Bombouaka",
+                  "slug": "bombouaka",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Boulogou",
+                  "slug": "boulogou",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Goundoga",
+                  "slug": "goundoga",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Loko",
+                  "slug": "loko",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Nandoga",
+                  "slug": "nandoga",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Pligou",
+                  "slug": "pligou",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Tamongue",
+                  "slug": "tamongue",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            },
+            {
+              "nom": "Tandjoaré 2",
+              "slug": "tandjoare-2",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Bagou",
+                  "slug": "bagou",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Doukpergou",
+                  "slug": "doukpergou",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Lokpano",
+                  "slug": "lokpano",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Mamproug",
+                  "slug": "mamproug",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Nano",
+                  "slug": "nano",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Sangou",
+                  "slug": "sangou",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Sissiak",
+                  "slug": "sissiak",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Tampialime",
+                  "slug": "tampialime",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nom": "Tône",
+          "slug": "tone",
+          "latitude": 10.889184,
+          "longitude": 0.185156,
+          "communes": [
+            {
+              "nom": "Tône 1",
+              "slug": "tone-1",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Bidjenga",
+                  "slug": "bidjenga",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Dapaong",
+                  "slug": "dapaong",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Kourientre",
+                  "slug": "kourientre",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Natigou",
+                  "slug": "natigou",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Pana",
+                  "slug": "pana",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Poissongui",
+                  "slug": "poissongui",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Toaga",
+                  "slug": "toaga",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            },
+            {
+              "nom": "Tône 2",
+              "slug": "tone-2",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Naki-Ouest",
+                  "slug": "naki-ouest",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Namaré",
+                  "slug": "namare",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Nanergou",
+                  "slug": "nanergou",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            },
+            {
+              "nom": "Tône 3",
+              "slug": "tone-3",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Lotogou",
+                  "slug": "lotogou",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Nioukpourma",
+                  "slug": "nioukpourma",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Tami",
+                  "slug": "tami",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Warkambou",
+                  "slug": "warkambou",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            },
+            {
+              "nom": "Tône 4",
+              "slug": "tone-4",
+              "latitude": null,
+              "longitude": null,
+              "cantons": [
+                {
+                  "nom": "Kantindi",
+                  "slug": "kantindi",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Korbongou",
+                  "slug": "korbongou",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Louanga",
+                  "slug": "louanga",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                },
+                {
+                  "nom": "Sanfatoute",
+                  "slug": "sanfatoute",
+                  "latitude": null,
+                  "longitude": null,
+                  "localites": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
